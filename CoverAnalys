@@ -1,1 +1,226 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<title>National Geographic – Sea Turtles</title>  <style>  
+  body {  
+    margin: 0;  
+    background: #02263d; /* fond uni */  
+    font-family: sans-serif;  
+    color: white;  
+    padding: 20px;  
+    display: flex;  
+    justify-content: center; 
+    font-family: monospace;   /* ← CHANGE LA POLICE ICI */
+  }  
+  
+  .page {  
+    width: 100%;  
+    max-width: 1100px;  
+    position: relative;  
+  }  
+  /* --- bulles --- */  
+  .bubble {  
+    position: fixed;  
+    bottom: -60px;  
+    border-radius: 50%;  
+    background: rgba(255,255,255,0.12);  
+    animation: rise 12s linear infinite;  
+    pointer-events: none;  
+  }  
+  @keyframes rise {  
+    from { transform: translateY(0); opacity: 0; }  
+    20% { opacity: 0.6; }  
+    to { transform: translateY(-120vh); opacity: 0; }  
+  }  
+  .b1 { left: 10%; width:20px;height:20px; animation-duration:14s; }  
+  .b2 { left: 40%; width:26px;height:26px; animation-duration:16s; }  
+  .b3 { left: 75%; width:16px;height:16px; animation-duration:12s; }  
+  
+.tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 12px;
+  font-size: 11px;
+  margin: 4px 6px 0 0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+  
+  /* --- HEADER/FOOTER --- */  
+  header, footer { text-align:center; margin-bottom:15px; }  
+  
+  /* --- LAYOUT GAUCHE / DROITE --- */  
+  .layout { display: flex; gap: 20px; flex-wrap: wrap; }  
+  .left { flex: 1 1 260px; }  
+  .right { flex: 0 0 40%; min-width: 260px; }  
+  
+  /* --- BOX DE TEXTE À GAUCHE --- */  
+  .box {  
+    background: rgba(0,0,0,0.4);  
+    padding: 12px;  
+    border-radius: 5px;  
+    margin-bottom: 10px;  
+  }  
+  
+  /* --- COVER À DROITE --- */  
+  .cover {  
+    position: relative;  
+    width: 100%;  
+    max-width: 380px;  
+  }  
+  .cover img {  
+    width: 110%;  
+    border: 4px solid #ffce2b;  
+  }  
+  
+  /* --- POINTS INTERACTIFS SUR L’IMAGE --- */  
+  .dot {  
+    width: 11px;  
+    height: 11px;  
+    background: yellow;  
+    border-radius: 50%;  
+    position: absolute;  
+    cursor: pointer;  
+  }  
+  .tooltip {
+    position: absolute;
+    background: rgba(0,0,0,0.85);
+    padding: 6px;
+    border-radius: 6px;
+    font-size: 12px;
+    display: none;
+    width: 150px;
+}
+  .dot:hover + .tooltip { display: block; }  
+  
+  /* --- AQUA vie --- */  
+  .obj { position: absolute; width: 100px; cursor: pointer; }  
+  .obj img { width: 100%; }  
+  
+  /* texte sac plastique */  
+  .plastic:hover .ptext { display:block; }  
+  .ptext {  
+    display:none;  
+    position:absolute;  
+    top:-40px;  
+    left:1px;  
+    font-size:12px;  
+    background:#0009;  
+    padding:6px;  
+    border-radius:6px;  
+  }  
+  
+  /* étoile tourney */  
+  .spin { animation: turn 3s linear infinite; }  
+  @keyframes turn { from{transform:rotate(0);} to{transform:rotate(360deg);} }  
+</style>  </head>  <body>  <!-- bulles -->  <div class="bubble b1"></div>  
+<div class="bubble b2"></div>  
+<div class="bubble b3"></div>  <div class="page">  <header>  
+<h1>Front Page Analysis – <span>National Geographic</span></h1>  
+      <p>February 1994 issue – “Sea Turtles: In a Race for Survival”</p>  
+      <p class="hint">Click around and find out!!(not much)</p>  
+</header>  <div class="layout">    <!-- GAUCHE -->    <div class="left">
 
+
+
+<div class="box">
+  <strong>National Geographic:</strong><br><br>
+
+  Type: Monthly magazine<br>
+  Publisher: The National Geographic Society now partly commercialized through Disney, (so their documentaries are available on Disney+) <br>
+  Access: magazine mostly through subscription, as shown in example (but still check your local newspaper seller)
+  No apparant political leaning <br>
+
+  <!-- TAGS STYLE SLIDE -->
+  <div class="tag">Founded: 1888</div>
+  <div class="tag">Science, nature, exploration, environment, world cultures</div>
+</div>
+
+<div class="box"><strong>  <strong>Photo of a hawksbill turle by David Doubilet, National Geographic underwater photographer.</strong><br></strong> </div>  
+    <div class="box"><strong>House style:</strong> Minimal text, strong photography, iconic yellow frame.</div>  
+<div class="box">
+  <strong>About this issue (Feb. 1994):</strong><br><br>
+  You can read this at the very top of the cover in small print.<br>
+  • Volume 185 – No. 2<br>
+  • “Sea Turtles: In a Race for Survival”<br>
+  • Other articles: Federal Lands, Hunstein Forest, Connecticut, Canada’s Rivers of Conflict<br>
+  • Mentioned at the top: Double Map Supplement: The World (a map supplement was included, how nice ! ^^ )”
+</div>
+
+<div class="box">
+  <strong>ANALYSIS OF THE LAYOUT:</strong><br>
+  <br>
+  <strong>Masthead:</strong><br>
+  Positioned at the top center. Large, white, with the classic serif font. Makes it extremely recognizable! An iconic element of the magazine almost unchanged for decades + bright yellow border.Their trademark<br>
+  Composition: single full-page image, very little text and the dominant deep blue color.<br>
+  Identity: minimalist, serious, environmental.<3<br>
+  <br>
+  <strong>Main image:</strong><br>
+  A sea turtle in motion, photographed with a long exposure effect producing artistic motion blur.No smaller pictures and no distractions, the focus is only the turle. It is not descriptive of its situation. The article is inside, we just apreceate the art for now. Minimalist layout, typical of National Geographic<br>
+  The image fills almost the entire page, framed by the yellow border<br>
+  <br>
+  <strong>Headlines:</strong><br>
+  Main headline: “SEA TURTLES – In a Race for Survival”<br>
+    White, bold, color, centered at the bottom It is simple, serious and with a scientific tone.
+  No sensational or dramatic wording (unlike tabloids). Although it seems like even more drama.<br>
+  <br>
+  <strong>Yellow border:</strong><br>
+  A signature element of the magazine that makes the cover highly identifiable on a newsstand<br>
+  <br>
+   <strong>Small text on the left</strong><br>
+  A very discreet list of additional articles:<br>
+  -Federal Lands<br>
+  -Return to Hunstein Forest<br>
+  -Connecticut<br>
+  -Canada’s Rivers of Conflict<br>
+  These elements give a preview of the issue’s contents without overshadowing the main image.<br>
+</div>
+
+<div class="box" style="border:2px dashed white; font-family: monospace;">
+  <strong>My opinion:</strong><br><br>
+  I have to admit I chose this cover despite the lack of informations around it mostly because it's pretty (aestethic). The reason may seem bland but it is true. I like the colors, the only color realy, the photographer's technique, the representation of animals, and the fact that it is simple, straight to the point and easy to analyse. (A turtle bc save the turtles ! yayyyy!) There is something powerful but calming about it. The long exposure effect makes the issue feel urgent, and the calm colours contrast with the idea of a “race for survival”. It makes me want to read more about it, however The book is €15 on Amazon, and if you're like me and not exactly excited to spend that, I hope you enjoyed this little blog tour of the front page instead. I also enjoyed the process of going through the National Geographic's Archives.
+</div>  
+
+  </div>    <!-- DROITE -->    <div class="right">  
+    <div class="cover">  <!-- Poster ma gueule -->  
+  <img src="https://m.media-amazon.com/images/I/71BaR81QFxL._AC_UF1000,1000_QL80_.jpg">  
+
+  <!-- points -->  
+  <div class="dot" style="top:19%; left:54%; transform:translateX(-50%);"></div>  
+  <div class="tooltip" style="top:10%; left:60%;">Masthead: the classic white serif title “National Geographic”.
+Recognisable and unchanged for decades.</div>  
+
+  <div class="dot" style="top:45%; left:50%;"></div>  
+  <div class="tooltip" style="top:45%; left:65%;">Main image: blurred turtle = mvmt+fragile.Technique called Motion blur</div>  
+
+  <div class="dot" style="top:2%; left:50%; transform:translateX(-50%);"></div>  
+  <div class="tooltip" style="bottom:30%; left:50%;">Cover line: “Double Map Supplement: The World”.
+Indicates a special extra map inside the issue.</div>  
+    
+  <div class="dot" style="bottom:14%; left:50%; transform:translateX(-50%);"></div>  
+  <div class="tooltip" style="bottom:30%; left:50%;">Main headline: “Sea Turtles: In a Race for Survival”.
+Serious tone, highlights the urgency of conservation.</div>  
+    
+  <div class="dot" style="top:66%; left:20%; transform:translateX(-50%);"></div>  
+  <div class="tooltip" style="bottom:30%; left:50%;">Title: “Cover lines: small list of extra articles.
+Very discreet to keep the focus on the image..</div>  
+    
+  <div class="dot" style="bottom:4%; left:50%; transform:translateX(-50%);"></div>  
+  <div class="tooltip" style="bottom:30%; left:50%;">Issue information: Volume 185, Number 2 (February 1994).</div>  
+
+</div>
+ <div class="box"><strong>Overall effect:</strong> This National Geographic cover follows all the visual codes of the magazine:a powerful full-page photograph, a short but meaningful title, and a clean, scientific, serious layout. The choice of a sea turtle, a symbol of endangered ecosystems (along with the polar bear), perfectly reflects the magazine’s editorial mission: raising awareness about the beauty and fragility of the natural world.  
+Blue tones and movement create a calm but serious mood.</div>  
+  </div>  
+</div>  <!-- OBJETS AUTOUR -->  <!-- Poisson lien -->  <a class="obj" style="bottom:20%; left:65%;" href="https://saveturtles.org/donate-save-sea-turtles-conservation-protect-endagered-species-charity-guide-save-marine-life-protect-sea-turtles/" target="_blank">  
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXN0M3c2a21jb281dHFxaHdvOHc5ZHEyaXd3NXJncWR6MjJmYmtkaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cnWv4tI5eINRFpkSuR/giphy.gif">  
+</a>  <!-- Sac plastique (+survol) -->  <div class="obj plastic" style="top:85%; right:2%;">  
+  <img src="https://e7.pngegg.com/pngimages/855/423/png-clipart-plastic-bag-plastic-shopping-bag-recycling-paper-bag-blue-white-thumbnail.png">  
+  <div class="ptext">Reduce, Reuse, Recycle. :(</div>  
+</div>  <!-- Étoile de mer qui tourne -->  <div class="obj star" style="top:1%; right:5%;" onclick="this.classList.toggle('spin')">  
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHhlMTkwYXYzb3VhbzlveTBzMGF0bnBkeXdnY3hpc3k3cHRsbWRibSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/WsAaQLHjY32kgwMUhx/giphy.gif">  
+</div>  <footer>Prepared by Belkis H.</footer>  </div>  
+</body>  
+</html> 
